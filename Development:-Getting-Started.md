@@ -56,7 +56,6 @@ and must be copied to the debug folder like so:
     - data
     - obs-plugins
     - obs.dll & ~dependencies/.dlls, etc. files~
-    - obs_net.example.exe
 ```
 
 ### 2. Build libobs yourself
