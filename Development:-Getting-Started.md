@@ -13,7 +13,7 @@ Optional:
 Visual Studio will be the main IDE for this guide.
 
 # 1. Clone the repository
-Using git or using your preferred method of cloning.
+Using git cli or using your preferred method of cloning.
  * `git clone https://github.com/lulzsun/RePlays.git`
 # 2. Open the Visual Studio project
  * Open `RePlays.sln` from the root folder
