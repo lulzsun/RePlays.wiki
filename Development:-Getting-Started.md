@@ -8,7 +8,7 @@ Prerequisites:
 Optional:
 * Visual Studio Code
 * OBS Studio 27.2.4
-* Cmake (if you are planning to build libobs yourself)
+* Cmake, git, & 7zip (if you are planning to build libobs yourself)
 
 Visual Studio will be the main IDE for this guide.
 
@@ -17,10 +17,11 @@ Using git or using your preferred method of cloning.
  * `git clone https://github.com/lulzsun/RePlays.git`
 # 2. Open the Visual Studio project
  * Open `RePlays.sln` from the root folder
-# 3. Run npm install
+# 3. (Optional) Run npm install
  * In the project's ClientApp folder, run `npm install` (from cmd/powershell)
     * This will download the necessary node modules for the React.js portion of the app
-    * Optionally, this step can be skipped
+
+This step can be skipped and is optional because when you start debugging, it will automatically run this command for you if you haven't already
 # 4. Copy libobs to Debug folder
 libobs is necessary for debugging and is not included with the project, the required files must be placed here:
 
@@ -61,7 +62,34 @@ and must be copied to the debug folder like so:
 ### 2. Build libobs yourself
 This is the best way if you want to match similar results to production.
 
-There is an included build script in the root folder to make life a lot easier. This requires you to have Cmake and Visual Studio 17 2022 installed on your system.
+There is an included build script in the root folder to make life a lot easier. 
 
-1. Run `build-libobs.cmd` in cmd/powershell from root 
+This requires you to have Cmake, git, 7zip, and Visual Studio 17 2022 installed on your system.
 
+Make sure Cmake, git and 7zip are in your system environmental variables (so they can be accessed through cmd) 
+
+1. Run `build-libobs.cmd` in cmd/powershell from root folder
+2. Build should be successful if the file `~\obs-studio-build\build\win64\bin\64bit\obs.dll` exists
+
+The script takes care of everything (cloning, building, downloading and copying certain third party obs plugins if necessary) for you and is what production builds run, so this will be matching results from production.
+
+# 5. Start debugging!
+You are now ready to start debugging! Upon initial debugging, the msbuild pre-build will take care of any missing files and provide warnings/errors if those files cannot be found (libobs files, React app files).
+
+# 6. Building a release
+To manually build a release on your machine, run the following command at the root of the project
+
+`dotnet publish /p:Configuration=Release /p:Version=X.X.X /p:PublishProfile=FolderProfile`
+
+You must specific a version in the numeral format of X.X.X (e.g. 1.69.420). 
+
+The build will make use of Squirrel and create deltas or full packages, including a Setup file. You can find these files in `bin\Deployment\Releases`.
+
+You can learn more about the Squirrel deployment process [here](https://github.com/Squirrel/Squirrel.Windows/blob/develop/docs/getting-started/0-overview.md#overview).
+
+# 7. (Optional) Using Visual Studio Code
+Visual Studio Code may be preferred when working with the React.js portion of the app. The React.js is the interface or front-end of the application.
+
+Open `~\ClientApp` in Visual Studio Code and begin working on the interface like any normal React.js workflow!
+
+It should be possible to use Visual Studio Code to modify C# files and debugging, but at the time of writing this guide, I have no experience in doing such.
