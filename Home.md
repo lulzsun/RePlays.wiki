@@ -1,6 +1,12 @@
 Welcome to the RePlays wiki!
 
 # FAQ
-1. Q. How can I contribute?
+## RePlays vs RePlaysTV
+**RePlaysTV** is the project that patches over the existing Plays.tv software to give it a custom user interface with plenty of upload platforms and additional features.
 
-   A. The best way is by fixing issues and making improvements to Replays. You can find out [how to set up the dev environment here](https://github.com/lulzsun/RePlays/wiki/Development:-Getting-Started) to get started.
+**RePlays** (_without the TV_) is a free and open source program that automatically manages recording of detected running games, with a clip editor that allows for quick video sharing.
+
+RePlays is software made from scratch, inspired by Plays.tv. It was created as a result of the deeper issues that underlie within the Plays.tv software that can't feasibly be fixed.
+
+## How can I contribute?
+The best way is by fixing issues and making improvements to Replays. You can find out [how to set up the dev environment here](https://github.com/lulzsun/RePlays/wiki/Development:-Getting-Started) to get started.
