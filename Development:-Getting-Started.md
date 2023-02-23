@@ -52,7 +52,7 @@ The required files and folders are as follows:
 and must be copied to the debug folder like so:
 
 ```
-- bin\Debug\net5.0-windows
+- bin\Debug\net7.0-windows
     - data
     - obs-plugins
     - obs.dll & ~dependencies/.dlls, etc. files~
