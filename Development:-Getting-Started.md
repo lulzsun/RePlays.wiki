@@ -25,14 +25,29 @@ This step can be skipped and is optional because when you start debugging, it wi
 # 4. Copy libobs to Debug folder
 libobs is necessary for debugging and is not included with the project, the required files must be placed here:
 
-`~bin\Debug\net5.0-windows`
+`~bin\Debug\net7.0-windows`
 
 At the time of writing this guide, you have a few options for where to get libobs:
-   1. Copy libobs from the official RePlays release
-   2. Copy libobs from the official OBS Studio 27.2.4 release
-   3. Copy libobs from the Streamlabs\obs-studio-node 27.5.32 hosted release
-   3. Build it yourself
-### 1. Copy libobs from RePlays/OBS Studio/Streamlabs
+   1. Build it yourself (**RECOMMENDED**)
+   2. Copy libobs from other sources
+
+### 1. Build libobs yourself
+This is the best way if you want to match similar results to production.
+
+There is an included build script in the root folder to make life a lot easier. 
+
+This requires you to have Cmake, git, 7zip, and Visual Studio 17 2022 installed on your system.
+
+Make sure Cmake, git and 7zip are in your system environmental variables (so they can be accessed through cmd) 
+
+Provided that you have all this, the build script is a one-click solution.
+
+1. Run `build-libobs.cmd` in cmd/powershell from root folder
+2. Build should be successful if the file `~\obs-studio-build\build\win64\bin\64bit\obs.dll` exists
+
+The script takes care of everything (cloning, building, downloading and copying certain third party obs plugins if necessary) for you and is what production builds run, so this will be matching results from production.
+
+### 2. Copy libobs from RePlays/OBS Studio/Streamlabs
 This step will be using Streamlabs as an example, you can download their libobs release [here](https://obsstudios3.streamlabs.com/libobs-windows64-release-27.5.32.7z).
 
 NOTE: Copying other versions of libobs that do not match the current release may cause different debugging results. It is recommended that you build libobs yourself or at the very least copy from RePlays production release.
@@ -57,20 +72,6 @@ and must be copied to the debug folder like so:
     - obs-plugins
     - obs.dll & ~dependencies/.dlls, etc. files~
 ```
-
-### 2. Build libobs yourself
-This is the best way if you want to match similar results to production.
-
-There is an included build script in the root folder to make life a lot easier. 
-
-This requires you to have Cmake, git, 7zip, and Visual Studio 17 2022 installed on your system.
-
-Make sure Cmake, git and 7zip are in your system environmental variables (so they can be accessed through cmd) 
-
-1. Run `build-libobs.cmd` in cmd/powershell from root folder
-2. Build should be successful if the file `~\obs-studio-build\build\win64\bin\64bit\obs.dll` exists
-
-The script takes care of everything (cloning, building, downloading and copying certain third party obs plugins if necessary) for you and is what production builds run, so this will be matching results from production.
 
 # 5. Start debugging!
 You are now ready to start debugging! Upon initial debugging, the msbuild pre-build will take care of any missing files and provide warnings/errors if those files cannot be found (libobs files, React app files).
