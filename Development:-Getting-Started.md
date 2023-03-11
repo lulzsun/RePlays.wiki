@@ -2,12 +2,12 @@ Want to help contribute to RePlays? Great! This page will help you get started o
 
 Prerequisites:
 * Visual Studio 17 2022
-* Node (14.15.4)
+* Node 17+
 * Knowledge in C# and Typescript (React.js)
 
 Optional:
 * Visual Studio Code
-* OBS Studio 27.2.4
+* OBS Studio 29.0.0
 * Cmake, git, & 7zip (if you are planning to build libobs yourself)
 
 Visual Studio will be the main IDE for this guide.
