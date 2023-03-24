@@ -9,4 +9,4 @@ Welcome to the RePlays wiki!
 RePlays is software made from scratch, inspired by Plays.tv. It was created as a result of the deeper issues that underlie within the Plays.tv software that can't feasibly be fixed.
 
 ## How can I contribute?
-The best way is by fixing issues and making improvements to Replays. You can find out [how to set up the dev environment here](https://github.com/lulzsun/RePlays/wiki/Development:-Getting-Started) to get started.
+The best way is by fixing issues and making improvements to Replays. You can find out [how to set up the dev environment here](https://github.com/lulzsun/RePlays/wiki/Development:-Windows) to get started.
