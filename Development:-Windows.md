@@ -25,7 +25,7 @@ This step can be skipped and is optional because when you start debugging, it wi
 # 4. Copy libobs to Debug folder
 libobs is necessary for debugging and is not included with the project, the required files must be placed here:
 
-`~bin\Debug\net7.0-windows`
+`~\bin\Debug\net7.0-windows`
 
 At the time of writing this guide, you have a few options for where to get libobs:
    1. Build it yourself (**RECOMMENDED**)
@@ -43,7 +43,7 @@ Make sure Cmake, git and 7zip are in your system environmental variables (so the
 Provided that you have all this, the build script is a one-click solution.
 
 1. Run `build-libobs.cmd` in cmd/powershell from root folder
-2. Build should be successful if the file `~\obs-studio-build\build\win64\bin\64bit\obs.dll` exists
+2. Build should be successful if the file `~\obs-studio-build\obs-studio-release\bin\64bit\obs.dll` exists
 
 The script takes care of everything (cloning, building, downloading and copying certain third party obs plugins if necessary) for you and is what production builds run, so this will be matching results from production.
 
