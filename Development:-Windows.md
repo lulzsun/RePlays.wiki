@@ -18,7 +18,7 @@ Using git cli or using your preferred method of cloning.
 # 2. Open the Visual Studio project
  * Open `RePlays.sln` from the root folder
 # 3. (Optional) Run npm ci
- * In the project's ClientApp folder, run `npm install` (from cmd/powershell)
+ * In the project's ClientApp folder, run `npm ci` (from cmd/powershell)
     * This will download the necessary node modules for the React.js portion of the app
 
 This step can be skipped and is optional because when you start debugging, it will automatically run this command for you if you haven't already
