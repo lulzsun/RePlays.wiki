@@ -10,6 +10,7 @@ Optional:
 * Visual Studio Code
 * OBS Studio 29.0.0
 * Cmake, git, & 7zip (if you are planning to build libobs yourself)
+  - Make sure 7z is in your system environment PATH
 
 Visual Studio will be the main IDE for this guide.
 
