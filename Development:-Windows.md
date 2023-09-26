@@ -2,7 +2,8 @@ Want to help contribute to RePlays? Great! This page will help you get started o
 
 Prerequisites:
 * Visual Studio 17 2022
-* Node 17+
+  - [.NET SDK 7.0.200](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-7.0.201-windows-x64-installer)
+* Node 18+
 * Knowledge in C# and Typescript (React.js)
 
 Optional:
