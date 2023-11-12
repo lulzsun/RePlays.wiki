@@ -1,7 +1,9 @@
 # TODO: finish writing "getting started" guide
 
 # Install
-- Manjaro
+This guide will be written for Arch based Linux distros.
+
+You need the following packages for both runtime and development:
 ```bash
-$ sudo pacman -S gtk3 webkit2gtk
+$ sudo pacman -Syu dotnet-runtime dotnet-sdk gtk3 webkit2gtk
 ```
