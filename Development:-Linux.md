@@ -1,7 +1,7 @@
 # TODO: finish writing "getting started" guide
 
 # Install
-This guide will be written for Arch based Linux distros.
+This guide will be written for Arch based Linux distros. Feel free to add sections for other specific Linux distros.
 
 You need the following packages for both runtime and development:
 ```bash
