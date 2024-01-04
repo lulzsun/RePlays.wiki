@@ -1,4 +1,4 @@
-# TODO: finish writing "getting started" guide
+# Work-in-progress
 
 # Install
 This guide will be written for Arch based Linux distros. Feel free to add sections for other specific Linux distros.
