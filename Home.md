@@ -2,7 +2,7 @@ Welcome to the RePlays wiki!
 
 # FAQ
 ## What is the difference between RePlays vs RePlaysTV?
-**RePlaysTV** is the late project that patches over the existing Plays.tv software to give it a custom user interface with plenty of upload platforms and additional features. This has been archived and is no longer in development.
+**RePlaysTV** is the late project that patches over the existing Plays.tv software to give it a working offline user interface with plenty of upload platforms and additional features. This has been archived and is no longer in development.
 
 **RePlays** (_without the TV_) is a free and open source program that automatically manages recording of detected running games, with a clip editor that allows for quick video sharing.
 
