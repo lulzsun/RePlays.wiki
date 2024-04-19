@@ -2,13 +2,13 @@ Want to help contribute to RePlays? Great! This page will help you get started o
 
 Prerequisites:
 * Visual Studio 17 2022
-  - [.NET SDK 7.0.200](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-7.0.201-windows-x64-installer)
+  - [.NET SDK 8.0.100](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.100-windows-x64-installer)
 * Node 18+
 * Knowledge in C# and Typescript (React.js)
 
 Optional:
 * Visual Studio Code
-* OBS Studio 29.0.0
+* OBS Studio 30.0.0
 * Cmake, git, & 7zip (if you are planning to build libobs yourself)
   - Make sure 7z is in your system environment PATH
 
@@ -16,7 +16,7 @@ Visual Studio will be the main IDE for this guide.
 
 # 1. Clone the repository
 Using git cli or using your preferred method of cloning.
- * `git clone https://github.com/lulzsun/RePlays.git`
+ * `git clone --recursive https://github.com/lulzsun/RePlays.git`
 # 2. Open the Visual Studio project
  * Open `RePlays.sln` from the root folder
 # 3. (Optional) Run npm ci
@@ -27,7 +27,7 @@ This step can be skipped and is optional because when you start debugging, it wi
 # 4. Copy libobs to Debug folder
 libobs is necessary for debugging and is not included with the project, the required files must be placed here:
 
-`~\bin\Debug\net7.0-windows`
+`~\bin\Debug\net8.0-windows`
 
 At the time of writing this guide, you have a few options for where to get libobs:
    1. Build it yourself (**RECOMMENDED**)
@@ -69,7 +69,7 @@ The required files and folders are as follows:
 and must be copied to the debug folder like so:
 
 ```
-- bin\Debug\net7.0-windows
+- bin\Debug\net8.0-windows
     - data
     - obs-plugins
     - obs.dll & ~dependencies/.dlls, etc. files~
