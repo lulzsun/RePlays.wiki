@@ -4,5 +4,5 @@ Feel free to reach out on Discord if you have issues or questions about the setu
 
 # Platforms
 
-- [Windows Guide](%2FDevelopment%3A-Windows)
-- [Linux Guide](%2FDevelopment%3A-Linux)
+*   [Windows Guide](./Development:-Windows)
+*   [Linux Guide](./Development:-Linux)
