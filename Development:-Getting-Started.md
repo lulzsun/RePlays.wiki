@@ -1,3 +1,4 @@
 # Platforms
-* [Windows Guide](https://github.com/lulzsun/RePlays/wiki/Development:-Windows)
-* [Linux Guide](https://github.com/lulzsun/RePlays/wiki/Development:-Linux)
+
+- [Windows Guide](./Development:-Windows.md)
+- [Linux Guide](./Development:-Linux.md)
