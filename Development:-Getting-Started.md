@@ -1,4 +1,4 @@
 # Platforms
 
-- [Windows Guide](./Development:-Windows.md)
-- [Linux Guide](./Development:-Linux.md)
+- [Windows Guide](.%2FDevelopment%3A-Windows)
+- [Linux Guide](.%2FDevelopment%3A-Linux)
